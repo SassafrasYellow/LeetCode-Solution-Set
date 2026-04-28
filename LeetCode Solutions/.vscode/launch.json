@@ -1,0 +1,89 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C/C++: Debug TwoSum",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\TwoSumExerciseOne\\TwoSum.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\TwoSumExerciseOne",
+            "environment": [],
+            "externalConsole": true,
+            "preLaunchTask": "Build TwoSum"
+        },
+        {
+            "name": "C/C++: Debug PalindromeNumber",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\PalindromeNumberExerciseNine\\PalindromeNumber.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\PalindromeNumberExerciseNine",
+            "environment": [],
+            "externalConsole": true,
+            "preLaunchTask": "Build PalindromeNumber"
+        },
+        {
+            "name": "C/C++: Debug RomantoInteger",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\RomantoIntegerExerciseThirteen\\RomantoInteger.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\RomantoIntegerExerciseThirteen",
+            "environment": [],
+            "externalConsole": true,
+            "preLaunchTask": "Build RomantoInteger"
+        },
+        {
+            "name": "C/C++: Debug PlusOne",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\PlusOneExerciseSixtySix\\PlusOne.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\PlusOneExerciseSixtySix",
+            "environment": [],
+            "externalConsole": true,
+            "preLaunchTask": "Build PlusOne"
+        },
+        {
+            "name": "C/C++: Debug RemoveNode",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\RemoveNthNodeExerciseNineteen\\RemoveNode.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\RemoveNthNodeExerciseNineteen",
+            "environment": [],
+            "externalConsole": true,
+            "preLaunchTask": "Build RemoveNode"
+        },
+        {
+            "name": "C/C++: Debug LengthLast",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\LengthofLastExerciseFiftyeight\\LengthLast.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\LengthofLastExerciseFiftyeight",
+            "environment": [],
+            "externalConsole": true,
+            "preLaunchTask": "Build LengthLast"
+        },
+        {
+            "name": "C/C++: Debug SortColor",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\SortColorsExerciseSeventyFive\\SortColor.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\SortColorsExerciseSeventyFive",
+            "environment": [],
+            "externalConsole": true,
+            "preLaunchTask": "Build SortColor"
+        }
+    ]
+}

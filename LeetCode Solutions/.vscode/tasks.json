@@ -1,0 +1,135 @@
+{
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build TwoSum",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/Fe${workspaceFolder}\\TwoSumExerciseOne\\TwoSum.exe",
+                "${workspaceFolder}\\TwoSumExerciseOne\\TwoSum.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\TwoSumExerciseOne"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build PalindromeNumber",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/Fe${workspaceFolder}\\PalindromeNumberExerciseNine\\PalindromeNumber.exe",
+                "${workspaceFolder}\\PalindromeNumberExerciseNine\\PalindromeNumber.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\PalindromeNumberExerciseNine"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ]
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build RomantoInteger",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/Fe${workspaceFolder}\\RomantoIntegerExerciseThirteen\\RomantoInteger.exe",
+                "${workspaceFolder}\\RomantoIntegerExerciseThirteen\\RomantoInteger.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\RomantoIntegerExerciseThirteen"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ]
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build PlusOne",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/Fe${workspaceFolder}\\PlusOneExerciseSixtySix\\PlusOne.exe",
+                "${workspaceFolder}\\PlusOneExerciseSixtySix\\PlusOne.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\PlusOneExerciseSixtySix"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ]
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build RemoveNode",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/Fe${workspaceFolder}\\RemoveNthNodeExerciseNineteen\\RemoveNode.exe",
+                "${workspaceFolder}\\RemoveNthNodeExerciseNineteen\\RemoveNode.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\RemoveNthNodeExerciseNineteen"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ]
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build LengthLast",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/Fe${workspaceFolder}\\LengthofLastExerciseFiftyeight\\LengthLast.exe",
+                "${workspaceFolder}\\LengthofLastExerciseFiftyeight\\LengthLast.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\LengthofLastExerciseFiftyeight"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ]
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build SortColor",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/Fe${workspaceFolder}\\SortColorsExerciseSeventyFive\\SortColor.exe",
+                "${workspaceFolder}\\SortColorsExerciseSeventyFive\\SortColor.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\SortColorsExerciseSeventyFive"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ]
+        }
+    ],
+    "version": "2.0.0"
+}
